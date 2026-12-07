@@ -13,7 +13,7 @@ const corsHeaders = {
 };
 
 const HQ_INGEST_URL =
-  "https://qiwrlzqryctjyyetmnpt.supabase.co/functions/v1/ingest";
+  "https://ztsortihbrewwnpgfjix.supabase.co/functions/v1/ingest";
 
 
 function getServiceClient() {

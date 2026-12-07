@@ -12,7 +12,7 @@ const RETRY_OLDER_THAN_MINUTES = 5; // Only retry submissions older than 5 minut
 const MAX_RETRY_ATTEMPTS = 10; // Give up after this many tries to avoid infinite loops
 
 const HQ_INGEST_URL =
-  "https://qiwrlzqryctjyyetmnpt.supabase.co/functions/v1/ingest";
+  "https://ztsortihbrewwnpgfjix.supabase.co/functions/v1/ingest";
 
 type HQForwardResult = {
   ok: boolean;
