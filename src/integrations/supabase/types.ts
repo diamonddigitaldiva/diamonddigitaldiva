@@ -23,6 +23,7 @@ export type Database = {
           text: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assessment_version: string
           created_at?: string
@@ -49,6 +50,7 @@ export type Database = {
           primary_focus: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           assessment_version: string
           created_at?: string
@@ -82,6 +84,7 @@ export type Database = {
           message: string
           rating: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -133,6 +136,7 @@ export type Database = {
           secondary_stage_url: string | null
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           assessment_version?: string | null
           consumed_at?: string | null
@@ -182,6 +186,7 @@ export type Database = {
           secondary_stage: string | null
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           assessment_version?: string | null
           created_at?: string
@@ -218,6 +223,7 @@ export type Database = {
           email: string | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -234,15 +240,16 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          options: Json
+          options: NonNullable<Json>
           question_index: number
           question_text: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          options?: Json
+          options?: NonNullable<Json>
           question_index: number
           question_text: string
           updated_at?: string
@@ -250,7 +257,7 @@ export type Database = {
         Update: {
           created_at?: string
           id?: string
-          options?: Json
+          options?: NonNullable<Json>
           question_index?: number
           question_text?: string
           updated_at?: string
@@ -281,6 +288,7 @@ export type Database = {
           webhook_sent: boolean
           webhook_sent_at: string | null
         }
+        ComputedFields: never
         Insert: {
           answers?: Json | null
           assessment_version?: string | null
@@ -338,6 +346,7 @@ export type Database = {
           stage_name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -363,6 +372,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
