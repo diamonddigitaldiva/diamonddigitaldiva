@@ -395,7 +395,7 @@ const BUDGET: Record<string, { spend: V3Spend; max: number }> = {
 };
 
 export const DECISION_POINT_NOTE =
-  "The Decision Point can help you compare your options and create an editable plan. Your completed MAP recommendation qualifies you for $17 now; the full price is $27. It is optional: you can act on this result without buying anything.";
+  "The Decision Point helps you compare your options and build a plan you can edit. Your MAP result gets you $17 instead of $27. It is optional and you can act on this result without buying anything.";
 
 // ---------------------------------------------------------------------------
 

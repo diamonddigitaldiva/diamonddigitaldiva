@@ -249,6 +249,30 @@ export function ResultScreen({
           </p>
         </section>
 
+        {result.decisionPoint && (
+          <section
+            className="p-5 rounded-sm border border-amethyst/40 bg-ivory"
+            data-testid="decision-point"
+            aria-label="The Decision Point"
+          >
+            <p className="text-[15px] text-charcoal leading-relaxed">{result.decisionPoint}</p>
+            <QuizButton
+              type="button"
+              variant="primary"
+              onClick={openDecisionPoint}
+              disabled={offerLoading}
+              className="w-full mt-4"
+            >
+              {offerLoading ? "Preparing your offer…" : "Continue to The Decision Point for $17"}
+            </QuizButton>
+            {offerError && (
+              <p role="alert" className="mt-2 text-[13px] text-charcoal leading-relaxed">
+                {offerError}
+              </p>
+            )}
+          </section>
+        )}
+
         <section className="p-5 rounded-sm border border-border bg-pearl" aria-labelledby="plan-heading">
           <h3 id="plan-heading" className="eyebrow text-amethyst mb-1">
             Your short plan
@@ -293,30 +317,8 @@ export function ResultScreen({
           </section>
         )}
 
-        {(result.decisionPoint || result.userNoteAcknowledgement) && (
-          <div className="space-y-2">
-            {result.decisionPoint && (
-              <p className="text-[13px] text-charcoal/80 leading-relaxed" data-testid="decision-point">
-                {result.decisionPoint}
-                <button
-                  type="button"
-                  onClick={openDecisionPoint}
-                  disabled={offerLoading}
-                  className="block mt-3 underline text-amethyst font-medium"
-                >
-                  {offerLoading ? "Preparing your offer…" : "Continue to The Decision Point for $17"}
-                </button>
-                {offerError && (
-                  <span role="alert" className="block mt-2">
-                    {offerError}
-                  </span>
-                )}
-              </p>
-            )}
-            {result.userNoteAcknowledgement && (
-              <p className="text-[13px] text-charcoal/80 leading-relaxed">{result.userNoteAcknowledgement}</p>
-            )}
-          </div>
+        {result.userNoteAcknowledgement && (
+          <p className="text-[13px] text-charcoal/80 leading-relaxed">{result.userNoteAcknowledgement}</p>
         )}
       </div>
 

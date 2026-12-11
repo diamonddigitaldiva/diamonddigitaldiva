@@ -274,8 +274,9 @@ describe("results", () => {
     expect(r.primary.nextStep.length).toBeGreaterThan(40);
     expect(ids(r)).toEqual(["monetize-what-you-know"]);
     expect(r.resources[0].url).toBe(MWYK_URL);
-    expect(r.decisionPoint).toContain("$17");
-    expect(r.decisionPoint).toContain("$27");
+    expect(r.decisionPoint).toBe(
+      "The Decision Point helps you compare your options and build a plan you can edit. Your MAP result gets you $17 instead of $27. It is optional and you can act on this result without buying anything."
+    );
     // The offer URL is issued by the server at click time; the result itself carries no link.
     expect(JSON.stringify(r)).not.toMatch(/decision-?point\.|the-decision-point/);
   });
